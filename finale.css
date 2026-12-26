@@ -1,0 +1,375 @@
+/* Paired tickets on the title screen. Both keep the route choice visible. */
+.rideOptions{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1vw,22px);
+  width:min(41.8vw,78vh);margin-top:calc(var(--unit)*2.5);filter:drop-shadow(0 4px 10px #01091e88)
+}
+.rideOptions :is(#openCard,#watchCard){
+  position:relative;width:100%;height:4.36em;margin:0;gap:.72em;
+  font:400 clamp(13px,min(1.33vw,2.46vh),30px)/1.27 Manrope,sans-serif;text-transform:none;
+  letter-spacing:.015em;white-space:nowrap;border-radius:5px
+}
+.rideOptions span{display:grid;gap:.2em;text-align:left}
+.rideOptions small{font-size:.733em;letter-spacing:.027em}
+.rideOptions svg{
+  flex:none;width:1.57em;height:1.4em;stroke:currentColor;stroke-linecap:round;
+  stroke-linejoin:round;stroke-width:1.85;fill:none;overflow:visible
+}
+.rideOptions #openCard::after{inset:.54em .98em}
+.rideOptions #watchCard{
+  color:var(--bone);border:1px solid #ffda94;
+  background:linear-gradient(135deg,#183353f7,#06152aeb 55%,#10263eeb);
+  box-shadow:inset 0 0 .8em #0004;text-shadow:0 1px 2px #021127
+}
+.rideOptions #watchCard::before{content:"";position:absolute;inset:3px;border:1px solid #d7b37969;border-radius:2px}
+.rideOptions #watchCard svg{color:var(--gold);width:1.24em;height:1.24em;stroke:none}
+#watchCard small{color:#dbeaf6}
+#watchCard:hover{filter:brightness(1.28);transform:translateY(-2px)}
+#watchCard:active{transform:translateY(1px)}
+#brand #longRide{color:#ffedc4;filter:drop-shadow(0 1px 3px #010819)}
+@media(max-aspect-ratio:11/10){
+  .rideOptions{width:min(92vw,69vh);margin-top:2.65vh;gap:2.3vw}
+  .rideOptions :is(#openCard,#watchCard){font-size:clamp(14px,min(4vw,2.6vh),24px)}
+}
+@media(max-width:1050px) and (min-aspect-ratio:11/10), (max-width:520px), (max-height:575px){
+  .rideOptions{width:min(47vw,104vh);gap:9px}
+  .rideOptions :is(#openCard,#watchCard){gap:.28em;flex-direction:column;height:5.8em}
+  .rideOptions span{text-align:center;gap:.05em}
+  .rideOptions #openCard::after{inset:.6em .85em}
+  .rideOptions #watchCard svg{height:1.4em}
+}
+@media(max-width:520px) and (max-aspect-ratio:11/10){
+  .rideOptions{width:92vw}
+  #home #brand{top:64.5%}
+  #brand #longRide{margin-top:1vh}
+  #home .maker{font-size:min(12px,3.2vw)}
+}
+@media(max-height:690px) and (orientation:portrait){
+  #home #brand{top:60%}
+  .rideOptions{margin-top:1.75vh}
+}
+@media(max-height:550px) and (orientation:landscape){
+  .rideOptions{width:min(50vw,102vh);margin-top:2.4vh}
+  .rideOptions :is(#openCard,#watchCard){height:4.7em;gap:.14em;font-size:clamp(12px,3.1vh,15px)}
+  .rideOptions svg,.rideOptions #watchCard svg{height:1.1em}
+  .rideOptions small{font-size:.8em}
+  #home .maker{bottom:2vh}
+}
+@media(max-width:625px) and (orientation:landscape){
+  #home #brand{left:28.5%}
+  .rideOptions{width:54vw}
+  #home .links{font-size:11px}
+  .rideOptions #openCard::after{display:none}
+}
+
+/* The title dialog and the end of the card share the same night sky. */
+#overlay[data-view=credits]{overflow:hidden;background:#040d1f}
+#overlay[data-view=credits] #panel{position:absolute;inset:0;width:auto;padding:0}
+.winterFinale{
+  --globe:min(44vw,75vh);
+  --star:#f8d393;--mist:#cedef2;
+  position:absolute;inset:0;isolation:isolate;display:grid;
+  grid-template-columns:1.04fr 1fr;grid-template-areas:"copy snow";align-items:center;
+  padding:max(env(safe-area-inset-top),3vh) 3.8vw max(env(safe-area-inset-bottom),3vh);
+  overflow:hidden;pointer-events:auto;touch-action:pan-y;text-align:center;
+  font:400 clamp(13px,min(1.17vw,2.08vh),25px)/1.52 Manrope,sans-serif;
+  color:var(--bone);text-shadow:0 1px 5px #030915;
+  background:
+    radial-gradient(ellipse 38% 47% at 73% 43%,#27598797,transparent 96%),
+    radial-gradient(ellipse 39% 65% at 23% 40%,#132e4f76,transparent 97%),
+    linear-gradient(156deg,#010713 0%,#071831 55%,#030a19 88%)
+}
+.winterFinale::before,.winterFinale::after{content:"";position:absolute;z-index:-1;pointer-events:none}
+.winterFinale::before{
+  inset:0;opacity:.85;
+  background:
+    radial-gradient(1.6px 1.6px at 19px 72px,#ffdc9dd9,transparent) 0 0/149px 191px,
+    radial-gradient(1px 1px at 103px 86px,#f6faffac,transparent) 0 0/157px 119px,
+    radial-gradient(1.25px 1.25px at 46px 12px,#b3d6f59e,transparent) 0 0/71px 101px,
+    radial-gradient(1.4px 1.4px at 89px 53px,#fff7dcbd,transparent) 0 0/239px 177px;
+  mask-image:linear-gradient(110deg,#0009,transparent 33%,black 58%)
+}
+.winterFinale::after{
+  left:0;top:0;width:3px;height:3px;border-radius:50%;color:#ffe3a4;
+  box-shadow:4vw 28vh,11vw 10vh,6vw 76vh,32vw 92vh,49vw 16vh,54vw 68vh,
+    66vw 5vh,85vw 13vh,94vw 29vh,91vw 72vh,96vw 93vh,56vw 88vh;
+  filter:drop-shadow(0 0 4px #ffcd70) drop-shadow(0 0 10px #edaf59)
+}
+.globeBox{grid-area:snow;position:relative;display:grid;justify-items:center;align-content:center;row-gap:.52em}
+.globeBox::before{
+  content:"";position:absolute;z-index:-1;top:1%;height:92%;width:100%;
+  background:radial-gradient(ellipse closest-side at 50% 50%,#8cbbe154 66%,#5089c133 82%,transparent),
+    radial-gradient(ellipse 48% 9% at 50% 90%,#a9c9f440,transparent)
+}
+.globeBox canvas{
+  cursor:grab;display:block;width:var(--globe);height:var(--globe);aspect-ratio:1;touch-action:none;
+  filter:drop-shadow(0 .7em 1.15em #01061288)
+}
+.globeBox canvas:active{cursor:grabbing}
+.globeNote{
+  display:flex;align-items:center;justify-content:center;gap:.92em;
+  font-size:.76em;letter-spacing:.19em;text-transform:uppercase;color:#e9f1ff
+}
+.globeNote::before,.globeNote::after{
+  content:"";width:2.56em;height:.84em;background:var(--star);
+  clip-path:polygon(0 50%,24% 0,19% 44%,100% 44%,100% 56%,19% 56%,24% 100%)
+}
+.globeNote::after{transform:scaleX(-1)}
+.globeBox #recordLabel{color:var(--star);font:italic 1.29em/1.18 Garamond,serif;min-height:1.18em;margin:.15em 0 0}
+.winterFinale.flat{grid-template-columns:1fr;grid-template-areas:"copy"}
+.flat .globeBox{display:none}
+
+/* Keep the controls pinned while longer credit lists scroll between them. */
+.finalCopy{
+  grid-area:copy;display:flex;flex-direction:column;align-items:center;
+  justify-self:center;justify-content:center;width:100%;max-width:42em;min-width:0;min-height:0;
+  max-height:100%;gap:1.6vh
+}
+.finalBrand{display:flex;gap:1em;align-items:center;text-align:left;letter-spacing:.13em;text-transform:uppercase;color:var(--star);font-size:.85em}
+.finalBrand img{width:4.5em;border-radius:50%;box-shadow:0 0 0 1px #f7d28475,0 .5em 1.2em #01061580}
+.finalBrand small{display:block;color:var(--mist);font-size:.83em;letter-spacing:.09em}
+#finalHeading{
+  display:flex;align-items:center;justify-content:center;gap:.37em;white-space:nowrap;
+  font:400 min(3.05em,3.65vw)/1.2 Cinzel,serif;letter-spacing:.035em;
+  color:#ffe2a9;text-shadow:0 1px 2px #774710,0 0 24px #ffbe5f38
+}
+#finalHeading::before,#finalHeading::after{
+  content:"";width:1.31em;height:.18em;background:linear-gradient(90deg,transparent,#ffc769,#ffdfa9);
+  clip-path:polygon(0 43%,82% 42%,92% 0,100% 50%,92% 100%,82% 58%,0 57%)
+}
+#finalHeading::after{transform:scaleX(-1)}
+.winterFinale[data-page=roll] #finalHeading{font-size:min(2.66em,3.05vw)}
+.finalCopy .pages{
+  min-height:0;max-height:52vh;width:100%;padding:0 1.25em;
+  overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;
+  scrollbar-width:thin;scrollbar-color:#c7a16475 transparent
+}
+.winterFinale[data-page=roll] .pages{overflow:hidden;padding:0}
+.winterFinale .headCredit,.scrollTrack span{
+  color:var(--star);font-size:.78em;text-transform:uppercase;letter-spacing:.17em
+}
+.winterFinale h3{margin:.04em 0 .14em;font:400 2.67em/1.06 Garamond,serif}
+:is(#panel,#cardExtra) .winterFinale p{font:inherit;margin:0 auto;max-width:34em;line-height:1.55;color:var(--mist)}
+.winterFinale b{color:var(--bone);font-weight:400}
+.winterFinale .creditsTools{
+  font-size:.94em;line-height:1.68;color:#e5f0ff;
+  width:100%;margin:1.06em auto;padding:1.02em 0;border-block:1px solid;
+  border-image:linear-gradient(90deg,transparent,#eec78185,transparent) 1
+}
+.winterFinale .creditsTools span{display:block}
+.winterFinale .fineprint{color:#b9c9dd;max-width:34em;margin:auto;font-size:.86em;line-height:1.57;text-wrap:balance}
+.winterFinale details{margin-top:.56em;font-size:.9em}
+.winterFinale summary{width:max-content;max-width:100%;margin:auto;cursor:pointer;color:var(--star);padding:.5em .84em}
+.winterFinale summary:hover{color:var(--bone)}
+.winterFinale .finalActions{display:flex;gap:.68em;justify-content:center;flex-wrap:wrap;flex:none;width:100%;font-size:.92em;padding:.36em 0}
+.finalActions button{
+  min-height:max(42px,3.12em);padding:.63em 1.12em;color:#ffe8bb;
+  border:1px solid #f3c3758c;border-radius:5px;letter-spacing:.012em;
+  background:linear-gradient(#1d3858ba,#06152df5);box-shadow:0 4px 10px #01071670
+}
+.finalActions :is(#cardSave,#musicToggle){
+  color:#351f09;border-color:#ffe6aa;background:linear-gradient(120deg,#e1a853,#ffeabb 58%,#eabc73)
+}
+.finalActions button:hover{filter:brightness(1.24);border-color:#ffdd9d}
+.finalActions button:focus-visible,.winterFinale summary:focus-visible{outline:2px solid #ffdf9d;outline-offset:3px}
+.winterFinale .creditRoll{height:43vh;overflow:hidden;mask-image:linear-gradient(transparent,black 16%,black 84%,transparent)}
+.scrollTrack{will-change:transform}
+.scrollTrack>div{height:22vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.scrollTrack h3{font-size:min(2.64em,5.55vh);margin:.19em 0 .14em;color:#fff2d3;text-wrap:balance}
+:is(#panel,#cardExtra) .scrollTrack p{font:italic min(1.46em,3.31vh)/1.12 Garamond,serif}
+
+/* A railway ledger with the player's score and the clues they asked for. */
+.report{width:min(100%,34em);margin:auto;font-variant-numeric:tabular-nums}
+.report .scoreRow,.report dl>div{display:flex;align-items:baseline;justify-content:space-between;text-align:left;gap:1em}
+.report .scoreRow{color:var(--star);font-size:1.08em}
+.report .scoreRow b{font:400 1.81em/1.16 Garamond,serif;color:#ffe2a8}
+.report dl{margin:.58em 0 .82em;border-block:1px solid #fbce7b70}
+.report dl>div{padding:.35em 0}
+.report dl>div+div{border-top:1px solid #cbd8ef1c}
+.report dt,.report .sightings,.report .buildLine{color:var(--mist)}
+.report dd{margin:0;text-align:right}
+.report .sightings,.report .buildLine{font-size:.93em;text-wrap:balance}
+.report .animalList{display:flex;flex-wrap:wrap;gap:.22em .88em;justify-content:center;margin:.35em 0 .68em;color:#b7cde1}
+.report .animalList span{white-space:nowrap}
+.report .found{color:#9af4cf}
+.report .buildLine b{color:var(--star)}
+
+@media(max-width:1100px), (max-height:650px){
+  .finalCopy{gap:1.1vh}
+  .finalCopy .pages{padding-inline:.65em}
+  .winterFinale .finalActions{gap:.54em;font-size:.9em}
+  .finalActions button{padding:.54em .82em}
+  .winterFinale .creditsTools{padding:.72em 0;margin:.74em auto}
+  .report dl>div{padding:.24em 0}
+}
+@media(max-aspect-ratio:1/1){
+  .winterFinale{
+    --globe:min(26vh,63vw);
+    grid-template-areas:"snow" "copy";grid-template-columns:minmax(0,1fr);
+    grid-template-rows:auto minmax(0,1fr);gap:1vh;
+    padding:max(1.25vh,env(safe-area-inset-top)) 4vw max(1.85vh,env(safe-area-inset-bottom));
+    font-size:clamp(13px,min(3.64vw,1.82vh),23px);
+    background:radial-gradient(ellipse 70% 29% at 50% 14%,#204369,transparent),
+      linear-gradient(160deg,#030c1c,#0b203a 39%,#020912 100%)
+  }
+  .winterFinale.flat{grid-template-rows:minmax(0,1fr)}
+  .globeBox{row-gap:.21em}
+  .globeBox::before{height:var(--globe);width:var(--globe)}
+  .globeBox #recordLabel{margin-top:0;font-size:1.15em}
+  .globeBox #recordLabel:empty{display:none}
+  .globeNote{font-size:.71em}
+  .finalBrand{font-size:.8em}
+  .finalBrand img{width:3.9em}
+  #finalHeading{font-size:2.22em}
+  .winterFinale[data-page=roll] #finalHeading{font-size:min(6vw,2.1em)}
+  .finalCopy{gap:.95vh;max-width:36em}
+  .finalCopy .pages{max-height:50vh;padding-inline:.45em}
+  .winterFinale .finalActions{font-size:.91em}
+  .finalActions button{min-height:42px}
+  .winterFinale .headCredit{font-size:.76em}
+  .winterFinale h3{font-size:2.2em}
+  .winterFinale .creditsTools{font-size:.91em}
+  .winterFinale .fineprint{font-size:.88em}
+  .report .scoreRow b{font-size:1.6em}
+  .report .animalList{gap:.15em .65em}
+}
+@media(max-width:520px){
+  .winterFinale.endShow .finalActions{gap:6px}
+  .endShow .finalActions button{flex:auto;padding-inline:.32em}
+  .endShow[data-page=roll] .finalBrand{display:none}
+}
+@media(max-height:705px) and (orientation:portrait){
+  .winterFinale{--globe:22vh;padding-inline:2.7vw}
+  .finalBrand img{width:3.26em}
+  .finalBrand{font-size:.77em}
+  .winterFinale .finalActions{gap:.38em}
+  .finalActions button{padding-inline:.65em}
+  .winterFinale .creditsTools{margin:.6em auto;padding:.55em 0}
+  .report dl>div{padding:.14em 0}
+  .winterFinale[data-page=roll] .finalBrand{display:none}
+}
+@media(max-height:550px) and (orientation:landscape){
+  .winterFinale{--globe:min(40vw,70vh);font-size:clamp(11px,3vh,15px);padding:2vh 2.6vw;grid-template-columns:1.22fr 1fr}
+  .finalBrand{font-size:.85em}
+  .finalBrand img{width:3.4em}
+  .finalCopy{gap:1vh}
+  #finalHeading{font-size:2em}
+  .finalCopy .pages{max-height:66vh}
+  .winterFinale h3{font-size:2.05em}
+  .winterFinale .creditsTools{padding:.54em 0;margin:.6em auto}
+  .winterFinale .finalActions{font-size:1em;gap:.43em}
+  .finalActions button{min-height:34px;padding-inline:.61em}
+  .report dl{margin:.32em 0 .48em}
+  .report dl>div{padding:.09em 0}
+  .report .animalList{margin-block:.1em .35em}
+  .globeBox{row-gap:.27em}
+  .scrollTrack>div{height:25vh}
+}
+@media(max-height:600px) and (orientation:portrait),(max-height:360px) and (orientation:landscape){
+  .finalBrand{display:none}
+  .finalCopy .pages{max-height:74vh}
+}
+@media(prefers-reduced-motion:reduce){
+  #overlay[data-view=credits]{animation:none}
+  .rideOptions button,.finalActions button{transition:none}
+}
+
+/* The express challenge and airborne presents. */
+#brand #joshMode{
+  display:flex;gap:.38em;white-space:nowrap;color:#fff2ca;background:linear-gradient(#943736,#651c27);
+  border:1px solid #ffcf84c7;box-shadow:inset 0 0 0 3px #561c25,0 2px 8px #0006;border-radius:5px;
+  font-size:.97em;padding:.62em .9em;min-height:40px
+}
+#joshMode small{color:#ffe29b;font-size:.65em;text-transform:uppercase;letter-spacing:.12em;margin-left:.25em}
+#brand #joshMode:hover{filter:brightness(1.25)}
+#tossGift{
+  position:absolute;top:62%;right:6%;height:3.4em;min-height:48px;min-width:8.7em;
+  font:600 clamp(15px,1.28vw,24px)/1 Manrope,sans-serif;color:#ffffe3;background:linear-gradient(#16705d,#064237);
+  padding:0 .95em .18em;border:2px solid #acefcd;border-radius:9px;
+  box-shadow:0 0 20px #63ffc052,0 3px 12px #0007;overflow:hidden
+}
+#tossGift.left{right:auto;left:6%}
+#tossGift i{position:absolute;inset:auto 0 0;height:5px;background:#f9db90;transform-origin:left}
+#tossGift:disabled{border-color:#ffdb98;background:#162943ed;color:#ffe3ae;cursor:default}
+#tossGift:disabled i{opacity:0}
+#tossGift:not(:disabled):hover{filter:brightness(1.15)}
+#trial{
+  position:absolute;inset:0;display:grid;place-items:center;z-index:10;pointer-events:auto;
+  background:radial-gradient(ellipse at 50% 50%,#06112138,#020819c9);
+  backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)
+}
+.trialCard{
+  width:min(92vw,28em);font:400 clamp(15px,min(1.36vw,2.44vh),26px)/1.5 Manrope,sans-serif;
+  border:1px solid #ecbd69;border-radius:10px;outline:1px solid #cca56a6e;outline-offset:-7px;
+  background:radial-gradient(ellipse at 50% -35%,#214761,#0b2039 55%,#06162b 100%);
+  text-align:center;box-shadow:0 12px 70px #010716a3;padding:1.9em 2em 1em
+}
+.trialBand{font-size:.75em;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
+.trialCard h2{font:600 2.25em/1.06 Garamond,serif;color:var(--bone);margin:.38em 0}
+.trialCard p{font:inherit;margin:.69em 0;text-wrap:balance}
+.trialCard strong{color:#ffc09d;font-weight:600}
+.trialCard p+p{color:#c5dceb;font-size:.92em}
+#trialGo{margin:.66em auto .35em;background:linear-gradient(#ffecb7,#e4af58);color:#341e14;
+  padding:0 1.35em;min-height:2.9em;border-radius:6px;border:1px solid #ffedcf}
+#trialGo kbd{font:inherit;font-size:.8em;border:1px solid #62442296;border-radius:4px;padding:.08em .46em}
+#trialExit{display:flex;min-height:2.7em;margin:auto;color:#f6d79b;font-size:.87em}
+
+
+@media(max-width:1060px) and (orientation:landscape),(max-width:590px){
+  #brand #longRide{gap:.67em;font-size:clamp(12px,1.47vw,15px)}
+  #brand #joshMode{padding:.58em .75em;min-height:36px}
+  #brand #joshMode svg{display:none}
+}
+@media(max-width:390px),(max-height:425px){
+  #longRide #driveNow svg,#longRide #start svg{display:none}
+}
+@media(max-height:500px) and (orientation:landscape){
+  #brand #longRide{font-size:clamp(11px,1.55vw,14px);margin:.2em 0;gap:.7em}
+  #brand #joshMode{min-height:30px;padding:.52em .78em}
+  #tossGift{min-width:7em;top:54%;font-size:14px}
+  .trialCard{width:min(93vw,34em);font-size:clamp(12px,3.5vh,16px);padding:1.24em 2em .61em}
+  .trialCard h2{font-size:2em;margin:.21em 0}
+  .trialCard p{margin:.4em 0}
+  #trialGo{margin:.37em 0 0}
+}
+@media(orientation:portrait){
+  #tossGift{top:55%;right:var(--edge)}
+  #tossGift.left{left:var(--edge)}
+  .trialCard{padding:1.68em 1.25em 1em}
+}
+
+
+/* Controller focus and the pocket guide share the conductor's ticket palette. */
+#padBadge{position:absolute;top:3.6vh;left:var(--edge);z-index:2;background:#06152bdf;border:1px solid #e2be794f;border-radius:2em;padding:.45em 1em .45em .55em;font-size:clamp(12px,1vw,17px);color:#ffedc6;gap:.55em}
+#padBadge span,.xbox :is(#action,#takeOver,#crewAssist)::before{display:inline-grid;place-items:center;color:#edfff7;background:#146842;border:1px solid #94eabd;line-height:1;width:1.6em;height:1.6em;border-radius:50%;font:bold .98em Manrope,sans-serif;letter-spacing:0}
+.xbox :is(#action,#takeOver)::before{content:"A"}
+.xbox #crewAssist::before{content:"Y";color:#432007;background:#ffd176;border-color:#ffe5aa}
+.xbox .pad-focus{outline:3px solid #fff8d9!important;outline-offset:3px!important;box-shadow:0 0 0 8px #156964,0 0 26px #55ffdf8c!important;scroll-margin:12px}
+#overlay[data-view=controller] #panel{width:min(775px,86vw);padding:5vh 0}
+#overlay[data-view=controller] .crest{display:none}
+#overlay[data-view=controller] #panel-title{font-size:clamp(24px,5.2vh,55px);margin-bottom:2.2vh}
+.padGuide{margin:0 auto;text-align:left;font-size:clamp(13px,1.95vh,19px);line-height:1.45}
+.padGuide div{display:grid;grid-template-columns:24% 1fr;gap:1em;border-top:1px solid #f8d59a36;padding:.62em .2em}
+.padGuide dt{color:#ffda98}
+.padGuide dd{margin:0;color:#eff5ff}
+.xbox .toy-hunt .th-flight{top:19%;left:50%;max-width:96%;transform:translateX(-50%);flex-direction:row}
+.xbox .toy-hunt .th-flight:before{display:none}
+.xbox .toy-hunt .th-stick{display:none}
+.xbox .toy-hunt .th-help{background:#061627db;padding:.3em .9em;border-radius:2em;max-width:97vw}
+.xbox .toy-hunt .pad-focus{outline-offset:1px!important;outline-color:#ecfff9!important;box-shadow:0 0 0 6px #11997b,0 0 18px #64ffdbb8!important}
+.xbox .ts-options>div:has(.pad-focus){outline:3px solid #fffcea;box-shadow:0 0 0 6px #11997b,0 0 18px #64ffdb66;background:#124c4d}
+.xbox .ts-options .pad-focus{box-shadow:none!important;outline:none!important}
+@media(max-aspect-ratio:6/5){.xbox .toy-hunt .th-flight{top:22%}}
+@media(orientation:portrait){.xbox .toy-hunt .th-help,.xbox .ts-pad-help{font-size:11px}}
+@media(max-width:600px){
+  #padBadge{font-size:11px;left:12px;top:16px}
+  .padGuide div{grid-template-columns:1fr;gap:.15em}
+  .xbox .ts-foot button{padding:.25em .36em;gap:3px;font-size:10px}
+}
+@media(max-height:500px) and (orientation:landscape){
+  #padBadge{font-size:10px;top:10px}
+  .xbox .pad-focus{outline-offset:1px!important;outline-width:2px!important;box-shadow:0 0 0 5px #156964!important}
+}
+
+/* Ticket masks clip outside outlines, so use an inset frame as well. */
+.xbox .ticket.pad-focus{box-shadow:inset 0 0 0 3px #fff8d9,inset 0 0 0 6px #106358!important}
+.xbox #game[data-card=home] #action::before{content:"X";background:#17447a;border-color:#a1d5ff}

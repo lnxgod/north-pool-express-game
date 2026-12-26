@@ -1,0 +1,255 @@
+NORTH POOL EXPRESS
+A Christmas card from Game Changers AI
+
+Extract the game ZIP and open index.html in a browser with WebGL 2 and hardware acceleration. Everything, including
+the music and voices, works offline.
+
+XBOX CONTROLLER
+
+Connect by Bluetooth or USB. Open the game, then press A. Use a browser
+that recognizes your pad as a standard gamepad. If the game is quiet,
+click inside it once to enable audio.
+
+View opens the controls. Menu pauses. Choose with the D-pad or left
+stick. A selects, B goes back. Press A to take over during autoplay.
+If the controller disconnects, reconnect it, release all controls and
+choose Resume. You can switch to the keyboard or touch at any time.
+
+* Walk with the left stick and look with the right. A interacts. In the
+  cocoa car, A talks and X continues to the pour. Hold A to pour or
+  ring the bell. Use the D-pad and A to swap ornaments. B deselects.
+* Drive with RT for steam and LT to brake. A whistles, Y changes the
+  camera. Toss with LB on the left or RB on the right. Use the left
+  stick to steer on ice and fly in both directions in the sleigh.
+* In the workshop, move the highlight with the D-pad or left stick.
+  Press A to choose. Go up for plans, down for stations and sideways
+  for parts. Hold RT and move the stick to walk freely. Y gives a hint.
+* At the bench choose Paint & cars. Select Add car, then move to Paint,
+  Lights, Logo or Car type. Press A to cycle through choices. Select
+  View train or press B. Choose Wrap my toy when you're ready.
+* Hold A to play on Christmas morning, X for the report. Hold RT to run
+  your toy in the credits. The left stick spins the globe.
+
+Your best scores for Play and Josh Mode are saved separately in this
+browser when storage is available. Trips using autoplay don't count.
+
+CHOOSE YOUR CHRISTMAS TRIP
+
+Play the game to make your own choices and drive. Take your time on the
+ticket, cocoa, signal and workshop. You can ask the crew for help.
+Watch autoplay to see the whole story hands-free in about 3½ minutes
+plus the closing music. Tap Take control to start playing at any point.
+Use Pause to switch back to autoplay. Neither option replaces a saved
+Full journey.
+
+Choose Josh Mode for a harder trip. The opening story is the same. You
+will see instructions before each of three challenges. Press Space or
+tap Start challenge. If you miss the goal, retry just that section.
+Your earlier progress stays safe. Autoplay is off in Josh Mode.
+
+* Deliver all three gifts on the mountain. Keep your speed in the
+  target band at least 80% of the time after the initial climb to speed.
+* Catch all three rails without a rescue. Keep the lake speed in range
+  at least 80% of the time. Outrun the crack with Steam.
+* Catch five smaller rings in a row. They come closer together.
+
+PLAY THE GAME
+
+1. Tap the ticket punch or press Space when the ring turns green. After
+   the third punch, look closely at your ticket.
+2. Walk through the cocoa car with Up and Down. Look with Left and
+   Right. Space talks to the highlighted person. Choose replies with
+   arrows and Space. On a phone, swipe or use the arrows and tap a
+   passenger. Each of the five friends has a different animal clue.
+   Talk to as many passengers as you like or skip straight to cocoa.
+   Choose the gold Pour cocoa to continue button in the aisle or at
+   any table. You can also press X on Xbox or Enter in the aisle.
+   Hold the cup, Space or A to pour, then release just before gold.
+3. Use Up for steam and Down to brake. Tap the controls to keep your
+   speed in the green. Give the engine more steam uphill. Watch for
+   three platforms. When Toss gift turns green, tap it or press the
+   matching Left or Right arrow. Each delivery earns 150 points.
+   These gifts are optional on the regular ride.
+   When an animal appears, press Space or tap Whistle to spot it.
+   You can also tap the animal itself. New sightings earn 100 points,
+   or 250 for the first match to a clue. No penalties!
+4. Swap two neighboring ornaments to line up three of a kind. Make
+   three matches to light the three signal lamps. Use arrows and Space,
+   tap two pieces or drag one onto its neighbor. Hints and crew help
+   are available if you get stuck.
+5. Steer into the green with Left and Right or drag sideways. On the
+   last crossing hold Up or Steam to outrun the breaking ice. The crew
+   will boost you if the crack catches up.
+6. Choose Free build or a starter plan. Walk with WASD or the Walk
+   stick. Drag to look around. Tap a station or press 1 to 4 to go
+   straight there. Left and Right find another part. Tap a piece or
+   press Space to fit it. Up and Down change plans.
+   At the bench, Up and Down add wings or a rotor. Choose Paint & cars
+   or press C to decorate the engine and add up to five cars. Pick a
+   car number to change its type, paint, lights or logo. Use Move or Remove
+   to rearrange your train. Choose View train, then Wrap my toy.
+   With the keyboard, C adds a car, Left and Right select it, T changes
+   type, J changes paint, L lights and G logos. Brackets move a car
+   and Delete removes it. Space returns to the preview. Press Space
+   again to wrap. Backspace from the preview lets you change parts.
+7. Pull Santa's bell sideways and release, or hold and release Space.
+   Choose Fly the sleigh. Use Up and Down to climb and dive, Left and
+   Right to steer. Or drag in any direction. Aim for five rings.
+   At home, hold Space, Up or the play button to run your toy.
+   Let go to coast to a stop.
+8. Choose See trip report or press Enter. Try your creation inside the
+   snow globe while the credits roll. Hold the globe or Space to race
+   or fly. Drag to spin. Save card downloads a Christmas picture.
+
+P or Escape pauses during play. M toggles sound, V toggles voices and
+R replays the passenger's answer. F toggles full screen where supported.
+
+FULL JOURNEY
+Choose Full journey for the nine-chapter adventure with walking, train
+repairs and gold stars. Allow about ten minutes for driving alone.
+Continue resumes a saved game. To start over, choose Chapters and then
+Christmas Eve. Starting a new run or chapter replaces your checkpoint.
+
+GET MOVING
+Walk with W A S D. Hold Shift to run. Drag to look around, or turn with
+the left and right arrows. On a touchscreen use the left stick and drag
+the right side to look. Follow the star. Press E or tap the star to face
+a goal. Move closer, then press E or tap the gold prompt to interact.
+
+CHRISTMAS EVE
+Find Grandpa's railway on the table. Hold Space, W or the throttle to
+drive. The blue dot is your train. The white line predicts where it will
+stop. Release as that line reaches gold. Overshoot? Try another lap.
+
+Get into bed. When you wake, put on your boots and open the front door.
+Walk out into the snow. The train doors need power. At the red signal box
+rotate the brass contacts to carry the light from left to right. Tap each
+contact or use arrows and E. A flashing ring can help if you get stuck.
+
+You can head straight for the steps, or take 36 seconds to rescue two lost
+parcels for an extra ice shield. Tap Find gifts or press Q to track them.
+When the doors open, walk up the steps and into the train.
+
+ON BOARD
+Look on the seats for your ticket and take it to Captain June. Tap the
+swinging punch or press Space as the ring turns green. Hold Down to
+steady it. The marks get faster as you go.
+
+To chat, tap a passenger up close or press T at the prompt. Press 1 or 2
+to choose a reply and T or E to leave.
+
+Drive to Pine Hollow. Collect three tins in the dining car and meet the
+chef. Hold the cup or Space to pour. Release a little early. The stream
+keeps going after you let go. Use A and D to steady the cup. Find the
+tins within 27 seconds or finish in the gold band for an ice shield.
+
+DRIVE THE TRAIN
+Take the controls after punching your ticket. Pine Hollow is your stop
+for cocoa. For a fresh 7.79 km run without the dining car break, choose
+Drive the train on the title screen. Use Continue to pick up your last
+checkpoint. Starting a new run replaces the current checkpoint.
+
+Hold W, Up, Space or Steam to accelerate. Release to coast. Hold S, Down
+or Brake to slow down. C or Cab view switches cameras. Watch for lower
+speed limits on bends, the bridge and in the tunnel. If the wheels spin,
+hold E or Sand while adding steam. Press H or tap Whistle when deer appear.
+
+Brake at the cue and keep braking until you stop within 12 m of the gold
+markers. Stop within 5 m for full marks. You can ease forward if short.
+Use A and D, the arrows, the buttons or drag the lit mechanism to repair.
+
+1. Signal box. Turn the three linked dials to gold. Let go to lock.
+2. Pine Hollow. Stop at the platform for passengers.
+3. In the pass a pipe bursts. Cut steam and hold B or Seal leak until
+   the valve shuts. If you lose too much water the engine shuts down.
+   Stop at the water tower. Fill three tanks and release just before
+   gold. Water keeps flowing briefly. Drain any excess.
+4. Frozen switch. Pull each pin against its spring. Release in gold.
+   Set off again and approach the lake at 45 to 55 km/h.
+
+The game saves completed repairs and the platform stop. A missed signal,
+speeding or ignoring deer costs you the approach. The mountain run is
+worth up to 2,500 points. The lake adds another 5,000.
+
+ACROSS THE ICE
+Choose Chapters and Across the Ice to practice just the 2.39 km lake.
+The daily Ice Rush race is separate. There are three breaks in the rails.
+Aim for 45 to 55 km/h as you leave the tracks.
+Going too fast breaks the surface. Stalling on the lake sinks the engine.
+
+On ice, follow the amber lights around the open water. Steer with A and
+D, the arrows, the touch buttons or a sideways drag. Release a little
+early to allow for sliding. The white needle shows your position and
+the gold band shows safe ice. The band turns green when you line up.
+Keep an eye on the ice strength bar. A shield buys time to steer clear.
+
+Look for blue lights where the rails resume. Slow to 32 to 48 km/h,
+align with the track and let the engine straighten. The beacons turn
+green when the wheels can catch. If you miss, brake and correct fast.
+Each successful return to the rails saves a checkpoint. Falling through
+the ice costs the progress and points since that checkpoint.
+
+At North Pool, brake as the braking distance reaches the distance left.
+Stop within 10 m of the platform center. Overshooting costs the approach.
+Each stretch gives two marks for keeping the ice intact and one for
+catching the rails. Stop within 5 m of the center for the last gold mark.
+Gold earns 500 points and silver earns 200. Eight gold marks earn the
+chapter star. A perfect crossing is worth 5,000 points.
+
+FLIGHT AND DAILY ICE RUSH
+Steer through ten gates with A and D, left and right arrows or a sideways
+drag. In the sleigh, use Up and Down or W and S to change altitude.
+Height assistance lasts until you take vertical control. Brake with
+Shift in the sleigh and S or Down in Ice Rush. You can also tap Brake.
+Hold Space or Boost through a gate to double points.
+Release between gates to recharge. A miss costs a heart unless a shield
+absorbs it. Three consecutive gold centers repair a missing heart.
+
+THE TOY HALL
+Collect the parts in clue order. A wrong guess costs six seconds. Use Q
+or tap Find the shield star. Get the star and all three parts within
+64 seconds to earn a flight shield. The story continues if time runs out.
+
+At the bench, time the drop of each swinging piece. Pick its name or
+press 1, 2 or 3 when the bar turns green. Hold Down to steady the load.
+If a piece bounces, it comes back. Try dropping it a little earlier.
+
+Walk up to Santa. Pull the bell sideways and release, or hold Space until
+you see Let go and release it. After flying home, find your present and
+finish two deliveries at the model railway with your sister.
+
+YOUR TICKET
+Pause to see each chapter's gold-star goal. Replay individual chapters
+to upgrade silver stars. The best result for each chapter stays on your
+ticket. Save a picture of your ticket at the end of the story.
+
+Ice Rush on the title screen is a daily race with a new course at midnight
+UTC. Everyone gets three hearts and the same course. It keeps its own
+record and leaves your story checkpoint alone. Choose Save scorecard to
+share a run. No scores are uploaded.
+
+P or Escape pauses. M toggles sound, V toggles voices, R replays the
+current line, and R replays the passenger's answer. F toggles full screen where supported. Saves and scores
+use local browser storage when available.
+
+CREDITS
+A Christmas card from Game Changers AI
+
+Zelda Hatzer, AI pilot
+Will (Dad)
+Pinky Hatzer
+Hannah Hatzer, ideas for the sleigh, train and passengers
+Joshua Hatzer, the idea for Josh Mode
+Krista, workshop design and train decorating
+
+Meshy provided the 3D character models. ElevenLabs voices the storyteller,
+Captain June and the chef. OpenAI Sound voices Santa and all
+13 passengers and provides the credits music, steam whistle, ice and
+motor effects. The background carols play softly beneath the journey.
+Silent Night by Franz Xaver Gruber
+The First Noël, traditional
+Jingle Bells by James Pierpont, 1857
+
+For our family, and the Christmas Eves we've spent watching The Polar
+Express together. This independent tribute is unaffiliated with the
+film or its creators.

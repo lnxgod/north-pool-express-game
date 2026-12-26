@@ -1,0 +1,12 @@
+{
+  "name": "north-pool-express",
+  "version": "14.0.0",
+  "description": "A Christmas Eve railway adventure",
+  "author": "Game Changers AI",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "share": "node share.cjs",
+    "test": "node test/mainline.cjs && node test/bell.cjs && node test/crossing.cjs && node test/card-physics.cjs && node test/xbox-analog.cjs"
+  }
+}

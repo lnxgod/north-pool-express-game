@@ -1,0 +1,228 @@
+/* The short ride uses the same title and controls as the long journey. */
+#longRide{display:flex;align-items:center;justify-content:center;gap:1.15em;margin-top:clamp(8px,1.7vh,24px);font-size:clamp(14px,calc(var(--unit)*1.19),24px);text-shadow:0 1px 8px #00102a}
+#longRide #start,#longRide #driveNow{margin:0;padding:0 .2em;gap:.42em;min-height:40px;height:auto;background:none;font:inherit;text-shadow:inherit;border:none;color:#ffedc4}
+#longRide svg{width:.91em;height:.91em;color:#f9ce86}
+#longRide #driveNow svg:first-child{display:none}
+#longRide #driveNow:hover,#longRide #start:hover{color:white;text-decoration:underline;text-underline-offset:4px}
+#home #brand .links{margin-top:0}
+#gameMark{width:clamp(42px,8vh,100px);height:auto;filter:drop-shadow(0 2px 7px #00112b)}
+#home .maker{gap:.85em;bottom:max(2.8vh,env(safe-area-inset-bottom))}
+#game[data-card=ornaments] header,#game[data-card=thanks] header{display:none}
+#cardExtra{position:absolute;inset:0}
+#game[data-card] #parts button{min-width:7em;line-height:1.2;margin-top:1em}
+#game[data-card] #hint{font-size:clamp(14px,1.12vw,21px)}
+#toyPower:active{color:white;background:#2c6f5d}
+
+/* Keep the speed cue next to the steering bar. */
+#game[data-card] :is(#speedDial,#support,#routeRule i,#sandKey){display:none}
+#game[data-card=line] #lineKeys,#game[data-card=lake] #handle{left:var(--edge)}
+#game[data-card=line] #handle{display:none}
+#game[data-card].crossing[data-phase=steer] #captions{bottom:4%;width:47%}
+#pilot{position:absolute;left:50%;bottom:calc(11.35% + 29px);transform:translateX(-50%);display:flex;align-items:center;gap:.85em;white-space:nowrap;padding:.52em 1em;background:#051527e8;color:#fff1d5;border:1px solid #ffe8ad8c;border-radius:6px;box-shadow:0 3px 20px #02142a77;font:400 clamp(14px,1.24vw,24px)/1.15 Manrope,sans-serif;font-variant-numeric:tabular-nums}
+#goalCue{padding-left:.85em;border-left:1px solid #ffffff50;color:#ffd28b}
+#pilot.ok{border-color:#90efd7ad}
+#pilot.ok #goalCue{color:#90ffcf}
+#findFriend,#friends{position:absolute;left:var(--edge);top:calc(max(13.5%,90px) + 2.4em);font-size:clamp(12px,1vw,18px);text-shadow:0 1px 6px #000}
+#findFriend{padding:.72em 1em;border:var(--rim);background:#061426bf;border-radius:4px}
+#findFriend.nearby{background:#11594ee6;border-color:#acffda;color:#f2fff1;box-shadow:0 0 16px #40eac454}
+#friends{margin-top:3.6em;color:#ffe1a6}
+
+@media(max-aspect-ratio:11/10){
+ #brand{top:63%}
+ #home .maker{bottom:max(2.4vh,env(safe-area-inset-bottom))}
+ #gameMark{width:clamp(36px,6vh,68px)}
+}
+@media(max-width:900px),(max-aspect-ratio:1/1){
+ #game[data-card].crossing[data-phase=steer] #captions{bottom:14%;width:96%}
+ #game[data-card] #parts button{min-width:0;flex:0 1 auto;padding:.75em .9em;letter-spacing:.022em}
+ #pilot{bottom:calc(22.5% + 28px);font-size:14px}
+ #findFriend,#friends{top:calc(20% + 26px)}
+ #game[data-card] #itinerary{width:52%;top:12.4%}
+ #game[data-card] #hint{font-size:13px}
+}
+@media(max-height:690px) and (orientation:portrait){
+ #brand{top:59%}
+ #longRide{margin-top:4px}
+ #gameMark{width:34px}
+}
+@media(max-height:550px) and (orientation:landscape){
+ #longRide{font-size:12px;margin-top:4px}
+ #longRide #start,#longRide #driveNow{min-height:30px}
+ #home .links button{min-height:32px}
+ #gameMark{width:9vh}
+ #game[data-card] #itinerary{top:4%;width:35%}
+ #game[data-card].crossing[data-phase=steer] #captions{bottom:3%;width:45%}
+ #game[data-card] #hint,#game[data-card] #parts button{font-size:12px}
+ #pilot{bottom:calc(18% + 23px);font-size:12px}
+ #game[data-card] #helm{bottom:18%}
+}
+
+#ending .production{font-size:clamp(12px,.93vw,18px);margin:.7em 0 0;letter-spacing:.02em;text-shadow:0 1px 4px #00142c}
+@media(max-height:650px){
+ #ending .production{font-size:11px;margin:.3em 0 0}
+}
+/* Autoplay has a mode switch in the same spot throughout the entire trip. */
+#watching,#crewAssist,#chaseNote,#flightCount{
+ position:absolute;z-index:6;display:flex;justify-content:center;align-items:center;gap:.8em;
+ background:#041222e8;color:#fff0cf;box-shadow:0 2px 12px #0005;border:1px solid #f6d39599;
+ border-radius:5px;text-shadow:0 1px 5px #001329;font-size:clamp(12px,1.04vw,20px)
+}
+#watching{right:var(--edge);top:max(calc(3.8vh + 54px),11%);padding:.32em .35em .32em 1em}
+#takeOver{background:#f6d395;color:#1e1207;padding:.55em .8em;border-radius:3px}
+#crewAssist{right:var(--edge);top:max(12.9%,94px);min-height:42px;padding:.7em 1em}
+#game.watchMode #crewAssist,#game.watchMode #action,#game.watchMode #toyPower,
+#game.watchMode #viewSwitch,#game.watchMode #pedals,#game.watchMode #handle,#game.watchMode #lineKeys{display:none}
+#game.watchMode[data-card=cocoa] #parts button{pointer-events:none}
+#game.watchMode #cardExtra:not(.thanks) button{pointer-events:none}
+#game[data-card=thanks] #menu{display:none}
+#game[data-card=cocoa] #captions{bottom:max(3.1vh,env(safe-area-inset-bottom));width:94%;max-width:1080px}
+#game[data-card=cocoa] #parts{flex-wrap:wrap;row-gap:0}
+#game[data-card=cocoa] #parts button{font-size:clamp(14px,1.12vw,22px);font-family:Manrope,sans-serif;letter-spacing:.015em;padding:.81em 1.3em}
+#game[data-card=cocoa] #parts.guestPick button{min-width:6.7em}
+#game[data-card=cocoa] #parts button:focus-visible,#game[data-card=cocoa] #parts button:hover{background:#0a4544}
+#game[data-card=home] #action{margin-top:.6em}
+#clueNote{position:absolute;top:calc(max(13.5%,90px) + 10em);left:var(--edge);font-size:clamp(12px,1vw,18px);color:#fdf4dc;background:#071a2bd6;padding:.4em .8em;border-radius:3px}
+#clueNote:empty{display:none}
+#chaseNote{left:50%;transform:translateX(-50%);top:17%;padding:.55em 1.2em;background:linear-gradient(#692b23df,#3d1616e6);color:#fff3c7;font-size:clamp(14px,1.33vw,24px)}
+#game[data-chase=yes] #powerRail{border-color:#fff2af;box-shadow:0 0 19px #fbb64d99}
+#game[data-chase=yes] #hint{color:#fff1a7}
+#flightCount{top:5%;left:50%;transform:translateX(-50%);padding:.68em 1.1em;flex-direction:column;gap:.45em}
+#flightCount div{display:flex;gap:.61em}
+#flightCount i{width:.84em;height:.84em;border:2px solid #ffd67e;border-radius:50%}
+#flightCount .hit{background:#ffdf6f;box-shadow:0 0 10px #ffac41}
+#flightCount .miss{opacity:.4}
+@media(max-width:900px),(max-aspect-ratio:1/1){
+ #game[data-card=cocoa] #parts button{padding:.7em;font-size:13px}
+ #game[data-card=cocoa] #parts.guestPick button{min-width:0;padding:.65em .85em}
+ #game[data-card=cocoa] #parts:not(.guestPick){gap:6px}
+ #game[data-card=cocoa] #parts:not(.guestPick) button{margin-top:.6em;max-width:31%;line-height:1.3}
+ #game[data-card=cocoa] #line{font-size:clamp(18px,5.6vw,27px)}
+ #watching{font-size:11px;top:calc(max(3.8vh,env(safe-area-inset-top)) + 46px)}
+ #game.watchMode.crossing #watching{top:20%}
+ #game.watchMode[data-card=ornaments] #watching{top:auto;bottom:1%}
+ #game.watchMode[data-card=workshop] #watching{top:10%}
+ #game.watchMode[data-card=flight] #watching{top:max(13%,calc(3.8vh + 42px))}
+ #flightCount{top:13%;left:var(--edge);transform:none}
+ #crewAssist{font-size:12px}
+ #clueNote{top:calc(20% + 110px);font-size:12px}
+ #chaseNote{top:max(27%,calc(20% + 82px));white-space:nowrap}
+ #game[data-chase=yes] #clueNote,#game[data-chase=yes] #friends{display:none}
+}
+@media(max-height:760px) and (orientation:portrait){
+ /* Keep the route and Josh Mode targets readable above the camera and takeover controls. */
+ #game[data-card] #viewSwitch,#game.watchMode.crossing #watching{top:max(20%,calc(12.4% + 60px))}
+}
+@media(max-width:345px) and (orientation:portrait){
+ #game[data-card=flight] header h2{font-size:15px}
+}
+@media(max-height:550px) and (orientation:landscape){
+ #game[data-card=cocoa] #parts button,#game[data-card=cocoa] #parts.guestPick button{padding:.5em .7em;min-height:35px;margin-top:5px}
+ #game[data-card=cocoa] #line{font-size:19px}
+ #chaseNote{top:23%;font-size:12px}
+ #game.watchMode[data-card=workshop] #watching{top:17%}
+ #flightCount{top:3%;left:50%;transform:translateX(-50%)}
+ #clueNote{top:calc(20% + 99px)}
+ #crewAssist{top:20%}
+}
+
+.report .extraSpot{color:#ffe3ab}
+#game.watchMode:not(.crossing) #hint,#game.watchMode #findFriend,
+#game.watchMode[data-card=cocoa] #parts{display:none}
+#game.watchMode #friends{margin-top:0}
+#game.watchMode #clueNote{top:calc(max(13.5%,90px) + 5em)}
+#game.watchMode #takeOver:focus-visible{outline-offset:3px}
+#game[data-card=line] #clueNote,#game[data-card=lake] #clueNote{max-width:min(32vw,225px);line-height:1.42;text-wrap:balance}
+@media(max-width:900px),(max-aspect-ratio:1/1){
+ #game.watchMode #clueNote{top:calc(20% + 72px)}
+}
+
+
+/* Walk along the aisle in the existing dining car. */
+.cocoaWalk{position:absolute;inset:0;touch-action:none;pointer-events:auto}
+.watchMode .cocoaWalk{display:none}
+.cocoaWalk button{border:1px solid #f8d08094;box-shadow:0 4px 14px #0006;background:#061627e8;color:#ffedc5;min-height:44px;border-radius:6px;font:600 clamp(14px,1.13vw,21px)/1.15 Manrope,sans-serif;transition-property:transform}
+.cocoaWalk .seatMarks button{position:absolute;transform:translate(-50%,-100%);border-radius:22px;padding:.48em 1.2em;min-height:38px;min-width:70px}
+.seatMarks button:after{content:"";position:absolute;top:100%;left:calc(50% - 6px);border:6px solid transparent;border-top-color:#ffd995}
+.seatMarks button.ready,.cocoaWalk button:hover{background:linear-gradient(#ffe8b1,#e8ad51);color:#2e180c;border-color:#fff5c0}
+.walkControls{position:absolute;bottom:max(9%,56px);left:50%;display:flex;transform:translateX(-50%);gap:clamp(4px,1vw,12px)}
+.walkControls button{width:clamp(42px,4.4vw,70px);height:clamp(44px,6.7vh,68px);font-size:clamp(22px,2vw,34px)}
+.walkControls .introduce{font-size:clamp(14px,1.18vw,20px);width:clamp(117px,14vw,215px)}
+.walkControls .introduce{background:linear-gradient(#12505c,#082938);border-color:#bde8dd;color:#fff7de}
+#game[data-card=cocoa] :is(#parts,.walkControls) button.pourNext{
+  background:linear-gradient(#ffedb6,#f5c370 68%,#e5a344);color:#351c0c;border:1px solid #fff1c9;
+  box-shadow:inset 0 -2px #a9652255,0 3px 13px #100805aa,0 0 19px #ffb14340;
+  text-shadow:0 1px #fff4cf85;text-transform:none;letter-spacing:.005em;
+  width:auto;max-width:none;min-width:0;padding:.62em .98em;gap:.64em;
+  font:600 clamp(14px,1.18vw,21px)/1.2 Manrope,sans-serif;white-space:nowrap;border-radius:6px
+}
+#game[data-card=cocoa] .walkControls button.pourNext{margin-left:.55em}
+#game[data-card=cocoa] button.pourNext:is(:focus-visible,.answerPicked){outline:3px solid #fffcde;outline-offset:3px;box-shadow:0 0 0 8px #166962}
+#game[data-card=cocoa] button.pourNext:hover{filter:brightness(1.1)}
+.pourNext svg{width:1.65em;height:1.65em;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.pourNext svg:last-child{width:1em}
+.pourNext kbd{display:none}
+@media(pointer:fine){
+  html:not(.xbox) .walkControls .pourKey{display:block;font:inherit;font-size:.82em;border:1px solid #85461299;padding:.2em .5em;border-radius:.35em;box-shadow:0 1px #97572380}
+}
+.xbox .pourNext .pourPad{display:grid;place-items:center;width:1.65em;height:1.65em;border-radius:50%;color:#f7fbff;background:#17447a;font:inherit;text-shadow:none}
+@media(max-width:950px){
+  #game[data-card=cocoa] #parts{display:grid;grid-template-columns:auto auto;gap:8px;max-width:495px;margin:1em auto 0}
+  #game[data-card=cocoa] #parts:not(.guestPick) button{max-width:none;min-height:42px;margin:0;padding:.55em .72em;white-space:normal}
+  #game[data-card=cocoa] #parts .pourNext:last-child:nth-child(3){grid-column:span 2}
+  #game[data-card=cocoa] #parts:not(.guestPick) .pourNext{font-size:14px}
+  #parts .pourNext:last-child:nth-child(4) svg{display:none}
+}
+@media(max-width:740px) and (orientation:portrait),(max-width:640px){
+  .walkControls{display:grid;grid-template-columns:auto auto 1fr auto auto;bottom:max(9%,55px);width:min(93vw,384px);gap:10px 5px}
+  .walkControls button,.walkControls .introduce{width:100%;min-width:0;height:clamp(44px,6vh,52px)}
+  .walkControls button[data-dir]{width:clamp(36px,10.5vw,50px)}
+  #game[data-card=cocoa] .walkControls button.pourNext{grid-column:1 / -1;width:100%;margin:0;font-size:16px}
+}
+@media(max-height:540px) and (orientation:landscape){
+  .walkControls{gap:4px;bottom:max(11%,38px)}
+  .walkControls button{min-height:38px;height:38px}
+  .walkControls button[data-dir]{width:35px}
+  .walkControls .introduce{width:110px;font-size:13px}
+  #game[data-card=cocoa] .walkControls button.pourNext{font-size:13px;padding:0 .6em;gap:.45em}
+  #game[data-card=cocoa] #parts{gap:6px;margin-top:7px}
+  #game[data-card=cocoa] #parts:not(.guestPick) button{min-height:35px}
+  @media(min-width:545px) and (max-width:640px){
+    .walkControls{display:flex;width:auto}
+  }
+}
+#game[data-card=cocoa] .answerPicked{outline:2px solid #ffe096;outline-offset:2px;background:#143f48}
+@media(max-height:540px){
+ .walkControls{bottom:11%}
+ .cocoaWalk .seatMarks button{min-height:33px}
+}
+@media(max-width:430px){
+ .cocoaWalk .seatMarks button{font-size:12px;padding:.5em .8em}
+}
+
+
+#game[data-card=line] #lineKeys{display:none}
+#game[data-card] #findFriend{display:flex;gap:.5em;min-height:46px;background:#062433d9;font-size:clamp(14px,1.03vw,19px);border-radius:6px}
+#game[data-card] #findFriend.nearby{background:#135e51;border-color:#acffda;box-shadow:0 0 22px #40eac49e}
+#game[data-card] #findFriend kbd{font:inherit;font-size:.86em;border:1px solid #fff3ca80;color:#ffe3ab;border-radius:3px;padding:.1em .36em}
+#game.watchMode #findFriend{display:none}
+#game[data-card] #friends{margin-top:4.2em}
+#game.watchMode #friends{margin-top:0}
+#winNotice{position:absolute;pointer-events:none;z-index:4;left:50%;width:max-content;max-width:86vw;white-space:nowrap;text-align:center;padding:.44em 1.26em;color:#ffedba;
+  font:600 clamp(14px,min(2.5vw,2.9vh),30px)/1.2 Cinzel,serif;letter-spacing:.034em;
+  text-shadow:0 2px 4px #321803,0 0 12px #fbb454;background:linear-gradient(90deg,transparent,#001426da 15% 85%,transparent)}
+@media(pointer:coarse),(max-width:720px){
+ #game[data-card] #findFriend kbd{display:none}
+ #game[data-card] #findFriend{font-size:13px;padding:.75em 1.16em}
+ #game[data-card] #clueNote{top:calc(20% + 118px)}
+}
+@media(max-height:550px) and (orientation:landscape){
+ #game[data-card] #clueNote{top:49%;max-width:18vw}
+ /* Only the mountain has gift prompts. The lake uses this corner for steering. */
+ #game[data-card=line] #clueNote{top:auto;bottom:max(4%,env(safe-area-inset-bottom));max-width:calc(27vw - var(--edge))}
+ #game[data-card] #friends{margin-top:3.9em}
+ #game[data-card] #findFriend{min-height:37px}
+}
+
+.cocoaWalk .seatMarks button.ready{color:#321b06;text-shadow:none}
+#game[data-card] #findFriend.nearby{border-width:2px}
+@media(max-width:420px){#winNotice{letter-spacing:0;font-size:12px}}

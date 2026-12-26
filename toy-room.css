@@ -1,0 +1,168 @@
+/* Workshop floor and four brass sockets. Leave the story header free. */
+.toy-hunt{position:absolute;inset:0;pointer-events:none;--trim:#e3bd787d;--gilt:#ffd48b;--ink:#071525f2;text-align:center}
+.toy-hunt .th-look{position:absolute;inset:12% 0 0;cursor:grab;touch-action:none;pointer-events:auto}
+.toy-hunt .th-look:active{cursor:grabbing}
+.toy-hunt button{pointer-events:auto;touch-action:manipulation}
+.toy-hunt .th-goal,.toy-hunt .th-tools{position:absolute;left:50%;transform:translateX(-50%);width:max-content;max-width:98%;text-shadow:0 2px 3px #090816,0 3px 12px #090816}
+.toy-hunt .th-goal{top:13.4%;font:600 clamp(25px,4.4vh,49px)/1 Garamond,serif;color:#fff5db}
+.toy-hunt .th-options{position:absolute;top:20.2%;left:50%;transform:translateX(-50%);display:flex;gap:clamp(3px,.5vw,10px);width:max-content;max-width:97%}
+.toy-hunt .th-options button{font-size:clamp(13px,1.74vh,20px);gap:.5em;white-space:nowrap;color:#ffebc5;background:linear-gradient(#163454ed,#071629f0);border:1px solid var(--trim);border-radius:.55em;min-height:42px;min-width:0;padding:.62em 1em;box-shadow:0 4px 12px #0707166e,inset 0 0 0 2px #0002;transition:transform .15s}
+.toy-hunt .th-options svg{width:1.85em;color:var(--gilt)}
+.toy-hunt .th-options button[aria-pressed=true]{color:#452204;background:linear-gradient(#fff6cc,#ecb964);border-color:#fff2c0;box-shadow:0 2px 14px #0e09089c,inset 0 0 0 2px #ffcf8d}
+.toy-hunt .th-options button[aria-pressed=true] svg{color:#532605}
+.toy-hunt.watch .th-options,.toy-hunt[data-mode=search] .th-flight,.toy-hunt:not([data-mode=search]) .th-plans{display:none}
+.toy-hunt .th-tray .installed.needed{background:linear-gradient(#243955,#162030);border-color:var(--trim)}
+.toy-hunt .th-tray .installed.needed:before{display:none}
+.toy-hunt .th-tools{bottom:max(3.5vh,env(safe-area-inset-bottom));display:grid;justify-items:center;gap:1.5vh}
+.toy-hunt .th-help{font-size:clamp(13px,1.75vh,21px);color:#fff0c7}
+.toy-hunt :is(.th-prev,.th-next,.th-tag,.th-tray button,.th-finish button){background:linear-gradient(#122439f2,var(--ink));border:1px solid var(--trim);box-shadow:inset 0 0 0 3px #1f2c3666,0 5px 13px #02061664;color:#fff0d1}
+.toy-hunt :is(.th-prev,.th-next){position:absolute;top:49%;border-radius:50%;width:clamp(46px,6.7vh,72px);aspect-ratio:1;transform:translateY(-50%);color:var(--gilt)}
+.toy-hunt .th-prev{left:2.2%}
+.toy-hunt .th-next{right:2.2%}
+.toy-hunt :is(.th-prev,.th-next) svg{width:70%}
+.toy-hunt .th-tag{position:absolute;transform:translate(-50%,-10%);font-size:clamp(13px,1.8vh,21px);padding:.5em .9em .5em .67em;gap:.36em;border-radius:2em;white-space:nowrap}
+.toy-hunt .th-tag svg{width:1.51em;color:var(--gilt)}
+.toy-hunt .th-tag.highlight,.toy-hunt .th-finish .th-confirm,.toy-hunt .th-tray button.complete{color:#321a08;text-shadow:none;background:linear-gradient(#fff4c6,#f0b962);border-color:#ffe9bd;box-shadow:0 3px 15px #1c0b0599,inset 0 0 0 3px #ffd995}
+.toy-hunt .th-tag.highlight svg,.toy-hunt .th-tray button.complete svg{color:#603316}
+.toy-hunt .th-tray,.toy-hunt .th-finish{display:flex;gap:clamp(5px,.8vw,15px)}
+.toy-hunt .th-tray button{display:flex;flex-direction:column;gap:.14em;border-radius:9px;min-height:4.61em;width:min(8.8em,17vw);font-size:clamp(12px,1.7vh,20px);padding:.42em .13em;line-height:1.18}
+.toy-hunt .th-tray button svg{width:2.45em;color:var(--gilt)}
+.toy-hunt .th-tray .th-guide{margin-left:1.1vw;width:min(5.9em,16vw)}
+.toy-hunt .th-tray .installed{background:linear-gradient(#135854,#083136);border-color:#93e6cf;position:relative}
+.toy-hunt .th-tray .installed:before{position:absolute;content:'✓';color:#bfffe0;top:.24em;right:.58em}
+.toy-hunt .th-finish button{padding:.89em 1.7em;border-radius:6px;min-height:44px;font-size:clamp(14px,2vh,22px)}
+.toy-hunt button:hover{filter:brightness(1.18);border-color:#ffdc90}
+.toy-hunt[data-mode=search] .th-finish,.toy-hunt:not([data-mode=search]) :is(.th-tray,.th-next,.th-prev),.toy-hunt.watch :is(.th-finish,.th-prev,.th-next,.th-guide){display:none}
+#cardExtra .toy-hunt.watch button{pointer-events:none}
+.toy-hunt.watch .th-look{cursor:default;pointer-events:none}
+@media (max-width:650px){
+ .toy-hunt .th-tools{bottom:max(4.25vh,env(safe-area-inset-bottom))}
+ .toy-hunt .th-tray button{font-size:clamp(11px,3.05vw,14px);min-height:5.85em}
+ .toy-hunt .th-tray .installed:before{right:.22em}
+ .toy-hunt .th-finish button{padding:.82em 1.29em}
+ .toy-hunt .th-goal{font-size:clamp(24px,7.1vw,33px);top:15.5%}
+ .toy-hunt .th-options{top:max(21.1%,calc(15.5% + 33px))}
+ .toy-hunt .th-options button{padding:.44em .5em;flex-direction:column;font-size:clamp(10px,2.66vw,14px);gap:.18em;line-height:1.15;min-height:49px}
+ .toy-hunt .th-options svg{width:2.24em}
+ .toy-hunt .th-plans button{width:18vw}
+ .toy-hunt .th-flight button{width:29vw}
+}
+@media (max-height:530px) and (orientation:landscape){
+ .toy-hunt .th-goal{top:13%;font-size:21px}
+ .toy-hunt .th-options{top:calc(13% + 26px)}
+ .toy-hunt .th-options button{font-size:clamp(11px,1.7vw,14px);flex-direction:row;padding:.44em .65em;gap:.28em;min-height:34px;width:auto}
+ .toy-hunt .th-options svg{width:1.65em}
+ .toy-hunt .th-tools{bottom:2vh;gap:.8vh}
+ .toy-hunt .th-tag{padding:.34em .67em;font-size:12px}
+ .toy-hunt .th-tray button{min-height:39px;font-size:12px;flex-direction:row;gap:.25em;width:min(9.32em,18.3vw)}
+ .toy-hunt .th-tray button svg{width:1.72em}
+ .toy-hunt .th-tray .installed:before{display:none}
+}
+@media (min-aspect-ratio:6/5){
+ .toy-hunt .th-flight{left:84%;top:49%;transform:translate(-50%,-50%);flex-direction:column;gap:1vh;max-width:26%}
+ .toy-hunt .th-flight:before{content:'Flight kit';font:600 clamp(20px,3.25vh,36px)/1 Garamond,serif;color:#fff5db;text-shadow:0 2px 3px #090816,0 3px 12px #090816}
+ .toy-hunt .th-flight button{width:auto;flex-direction:row;justify-content:start}
+ .toy-hunt:not([data-mode=search]) .th-goal{top:10.3%}
+}
+@media (orientation:landscape) and (max-width:780px) and (max-height:530px){
+ #game[data-card=workshop] header h2{display:none}
+}
+
+/* Walk control and the railway finishing bench. */
+.toy-hunt .th-stick{position:absolute;bottom:20%;left:4vw;display:none;width:clamp(61px,10vmin,108px);aspect-ratio:1;border-radius:50%;background:#071526aa;border:1px solid #ffe1ab9c;touch-action:none;box-shadow:0 4px 16px #02091955}
+.toy-hunt .th-stick i{width:43%;aspect-ratio:1;border-radius:50%;background:radial-gradient(ellipse at 40% 25%,#fff3d0,#d69437 82%);box-shadow:0 2px 5px #081628}
+.th-stick span{position:absolute;bottom:4%;font-size:10px}
+.toy-hunt .th-finish .th-custom{background:linear-gradient(#1a665d,#053c3a);border-color:#70e6c5}
+.toy-hunt:not([data-mode=trim]) .trim-shop,.toy-hunt[data-mode=trim] :is(.th-flight,.th-tools),.toy-hunt.watch .trim-shop{display:none}
+.trim-shop{font-size:clamp(13px,min(2.2vh,1.25vw),19px)}
+.trim-shop :is(.ts-top,.ts-bottom){position:absolute;left:50%;transform:translateX(-50%);max-width:97%;width:max-content}
+.trim-shop :is(.ts-top,.ts-switch,.ts-options,.ts-foot){display:flex;align-items:center;justify-content:center;gap:.55em}
+.trim-shop .ts-top{top:17%;padding:.37em;background:#071729d9;border:1px solid var(--trim);border-radius:10px}
+.trim-shop .ts-bottom{bottom:max(3.5vh,env(safe-area-inset-bottom));display:grid;gap:1.55vh}
+.trim-shop button{background:linear-gradient(#183451f5,#071529fa);border:1px solid var(--trim);border-radius:6px;min-height:2.84em;padding:0 1.12em;color:#ffebc5;box-shadow:0 3px 8px #06091155;white-space:nowrap}
+.ts-switch button{min-width:2.85em;padding:0 .78em}
+.trim-shop button[aria-pressed=true],.trim-shop .ts-done{color:#351b09;background:linear-gradient(#fff3c3,#e7b462);border-color:#ffedb3}
+.trim-shop button:disabled{opacity:.52;filter:none;cursor:default}
+.trim-shop .ts-add{background:linear-gradient(#18675e,#064139);color:#e9fff2;border-color:#8becc8}
+.trim-shop .ts-remove{color:#ffdccc;border-color:#d38c6f;background:#562531ec}
+.ts-options>div{width:14em;max-width:31vw;color:#ffdd9e;border:1px solid #e6b873bf;border-radius:10px;background:linear-gradient(#122e49f5,#061325fc);box-shadow:0 5px 14px #0609115c;padding:.38em .14em .04em}
+.ts-options>div>span{font-size:.73em;text-transform:uppercase;letter-spacing:.18em}
+.ts-options>div>div{display:flex;align-items:center;justify-content:space-between}
+.ts-options>div button{padding:0;min-width:0;border:none;background:transparent;box-shadow:none;color:#fff6df}
+.ts-options>div button:nth-child(2){flex:1;gap:.38em;white-space:normal;font-size:.96em;line-height:1.17}
+.ts-options img{width:2em}
+.ts-options>div button:is(:first-child,:last-child){font-size:1.52em;min-height:1.94em;width:1.4em;flex:none;color:#f6c47c}
+.ts-options button:hover{color:white;background:#ffc9671f}
+
+.ts-options [data-lights]:not([data-lights="0"]) button:nth-child(2)::before{content:"";width:.78em;height:.78em;flex:none;border-radius:50%;background:var(--light,#ffdb73);box-shadow:0 0 8px #ffeaa971}
+.ts-options [data-lights="2"]{--light:linear-gradient(125deg,#ff8069,#f8ee72,#6cfa8e,#50bcff,#bb8dff)}
+.ts-options [data-lights="3"]{--light:#94eaff}
+@media(pointer:coarse){.toy-hunt:not(.watch)[data-mode=search] .th-stick{display:flex}}
+@media(max-width:720px),(orientation:portrait){
+ .trim-shop .ts-top{top:22%}
+ .trim-shop :is(.ts-top,.ts-switch,.ts-options,.ts-foot){gap:1.1vw}
+ .trim-shop .ts-bottom{width:98%}
+ .ts-switch button{min-width:8vw;padding:0 .35em}
+ .trim-shop button{min-height:3.28em}
+ .trim-shop :is(.ts-add,.ts-foot button){padding:.28em .73em;font-size:clamp(11px,3.18vw,14px)}
+ .ts-options>div button:is(:first-child,:last-child){width:1.28em;min-height:2.36em}
+ .ts-options>div button:nth-child(2){font-size:clamp(10px,3vw,13px)}
+ .ts-options img,.ts-options [data-lights] button:nth-child(2)::before{display:none}
+ .toy-hunt .th-finish button{font-size:clamp(11px,3.2vw,15px);padding:.6em .8em}
+}
+@media(max-height:530px) and (orientation:landscape){
+ .trim-shop .ts-top{top:18%;padding:.17em}
+ .trim-shop .ts-bottom{bottom:1.25%;gap:1vh}
+ .trim-shop button{min-height:2.42em;font-size:12px}
+ .ts-options>div button:is(:first-child,:last-child){min-height:1.64em}
+ .ts-options>div{padding:.1em .14em 0}
+ .ts-options>div button:nth-child(2){font-size:.87em}
+ .toy-hunt .th-finish button{font-size:12px;min-height:35px;padding:.53em .88em}
+ .toy-hunt .th-stick{left:3vw;bottom:19%;width:52px}
+ .toy-hunt .th-stick span{display:none}
+}
+
+
+.trim-shop button{transition:transform .18s}
+@media(min-aspect-ratio:6/5){
+ .toy-hunt.with-cars .th-flight{top:19%;left:50%;max-width:93%;transform:translateX(-50%);flex-direction:row}
+ .toy-hunt.with-cars .th-flight:before{display:none}
+}
+
+
+.toy-hunt .th-station{position:absolute;transform:translate(-50%,-100%);padding:.49em 1em;min-height:36px;gap:.48em;font-size:clamp(12px,1.08vw,17px);color:#ffe9b4;background:#123436ef;border:1px solid #f7c06c;border-radius:6px;box-shadow:0 4px 15px #03071177}
+.th-station:after{content:"";position:absolute;top:100%;left:calc(50% - 6px);border:6px solid transparent;border-top-color:#ffdb8a}
+.th-station svg{width:1.55em;color:#ffcd7c}
+
+
+/* Independent enamel and finishing options. On narrow screens give each
+   pair a full row so the central label and both arrows can be tapped. */
+.ts-pad-help{display:none}
+.xbox .ts-pad-help{display:block;justify-self:center;padding:.32em .93em;font-size:.94em;border-radius:1em;color:#fff6d8;background:#071729e3}
+.ts-options [data-paint] button:nth-child(2)::before{content:"";width:1.06em;height:1.06em;flex:none;background:var(--enamel);border:1px solid #ffefd0;border-radius:50%;box-shadow:inset 1px 2px 3px #fff6,0 1px 4px #01091c}
+.ts-options>div{width:13em;max-width:23vw}
+@media(max-width:720px) and (orientation:portrait),(max-width:540px){
+  .trim-shop .ts-options{display:grid;grid-template-columns:1fr 1fr;max-width:460px;width:98%;margin:auto}
+  .trim-shop .ts-options>div{width:auto;max-width:none;min-width:0;padding:.2em .08em 0}
+  .trim-shop .ts-options>div[data-field=type][hidden]+div{grid-column:span 2}
+  .ts-options>div button:is(:first-child,:last-child){width:1.85em;min-height:2.08em}
+  .ts-options>div button:nth-child(2){font-size:clamp(11px,3.12vw,14px);min-height:40px}
+  .trim-shop .ts-top{top:19%}
+  .trim-shop .ts-bottom{bottom:max(1.65%,env(safe-area-inset-bottom));gap:.9vh}
+  .trim-shop .ts-foot{gap:1vw}
+  .trim-shop .ts-foot button{padding:.25em .52em;min-height:40px}
+}
+@media(orientation:landscape) and (min-width:541px) and (max-width:900px){
+  .ts-options>div{min-width:0;width:23vw}
+  .ts-options>div button:nth-child(2){font-size:clamp(10px,1.63vw,14px)}
+  .ts-options>div button:is(:first-child,:last-child){width:1.4em}
+  .ts-options img{display:none}
+  .ts-options>div button:nth-child(2)::before{width:.75em;height:.75em}
+}
+@media(max-width:370px),(max-height:620px) and (orientation:portrait){
+  .trim-shop .ts-options button:is(:first-child,:last-child){width:1.5em;min-height:1.75em}
+  .trim-shop .ts-options>div button:nth-child(2){font-size:11px;min-height:34px}
+  .trim-shop .ts-top{top:21%}
+  .trim-shop .ts-bottom{bottom:1%}
+}
+

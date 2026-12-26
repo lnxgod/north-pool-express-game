@@ -1,0 +1,16 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const {execFileSync}=require('node:child_process');
+process.chdir(__dirname);
+require('./build.cjs');
+const cwd='output/share';
+const zip=path.resolve('North Pool Express - Game Changers AI.zip');
+fs.mkdirSync(cwd,{recursive:true});
+fs.copyFileSync('North Pool Express.html',cwd+'/index.html');
+fs.copyFileSync('How to Play.txt',cwd+'/How to Play.txt');
+const temp=path.resolve(cwd,'game.zip');
+fs.rmSync(temp,{force:true});
+execFileSync('zip',['-X','-9',temp,'index.html','How to Play.txt'],{cwd});
+execFileSync('unzip',['-t',temp],{stdio:'inherit'});
+fs.renameSync(temp,zip);
+console.log(zip);

@@ -1,0 +1,10 @@
+# Two carols for the journey
+
+For the Christmas Eve game, the playtest request was to make the music more passive. The quiet instrumental arrangements in `audio.js` use the upper melodies in these public-domain printed scores.
+
+- Franz Xaver Gruber, **Silent Night**. The tune in [Stille Nacht, Heilige Nacht, no. 104](https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/NonEnglish/Images/stille_nacht-jappe-100.jpg) appears in [Thomas H. Jappe, *Elements of German Grammar*, American Book Company, 1905, p. 100](https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/NonEnglish/stille_nacht_heilige_nacht.htm). Transposed from C to D.
+- Traditional English, **The First Noël**. Henry Ramsden Bramley and John Stainer, [*Christmas Carols New and Old*, London, Novello, Ewer & Co., c. 1878, no. 6](https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/first_nowell.htm). In the print the title is *The First Nowell*. [Page 12](https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/Images/Bramley_Stainer/First_Nowell_6a.gif) and [page 13](https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/Images/Bramley_Stainer/First_Nowell_6b.gif) show the verse and refrain.
+
+The game synthesizes both arrangements in the existing offline Web Audio mixer. A soft felt attack, sustained woodwind and bowed accompaniment share one musical clock across scenes. A short rest separates the carols. The cocoa recording has its own short spotlight with gain reduced from 0.36 to 0.13. The carols pause while recorded cues play. Jingle Bells retains the existing credits arrangement and volume. Speech still reduces the music and atmosphere by about 9 dB.
+
+In a silent Chromium test with --mute-audio, an OfflineAudioContext rendered one complete cycle to memory at 22,050 Hz. All bars passed the duration check, and the transport returned to its start after 87.59 seconds. Dry stereo peaks were −21.5 and −22.5 dBFS, with RMS levels of −34.4 and −34.6 dBFS. No system audio or speakers were used. These are signal measurements, not a listening test.
