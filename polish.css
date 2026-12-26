@@ -4,6 +4,24 @@
   box-shadow: 0 0 0 1px #f7d28486, 0 .4em 1em #01061580;
 }
 
+#home .maker a {
+  display: grid;
+  align-content: center;
+  min-height: 44px;
+  line-height: 1.55;
+  color: inherit;
+  text-decoration: none;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+#home .maker a > span:last-child {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: .21em;
+}
+#home .maker a:hover > span:last-child { color: white; }
+#home .maker a:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+
 /* Gold always points to the next story beat. Leave the 3D play area clear. */
 #game:is([data-card=intro],[data-card=arrival],[data-card=ticket],
          [data-card=punch],[data-card=santa],[data-card=bell]) #action {

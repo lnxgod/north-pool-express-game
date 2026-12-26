@@ -751,7 +751,7 @@ $('game').onpointermove=e=>{
   if(downId==null||e.pointerId===downId)pointer(e);
 };
 $('game').onpointerdown=e=>{
-  if(modal||transition||e.button!==0||e.target.closest('button'))return;
+  if(modal||transition||e.button!==0||e.target.closest('button,a[href]'))return;
   if(walk&&s.phase==='explore'){walk.touch(e);return}
   if(!e.isPrimary&&s.phase!=='steer'){
     if(card&&['line','lake'].includes(s.phase))card.tap(e.clientX,e.clientY);
@@ -787,7 +787,7 @@ document.addEventListener('visibilitychange',()=>{
   score.pause(document.hidden||!!(modal&&!$('story').hidden));
 });
 window.addEventListener('keydown',e=>{
-  if(e.altKey||e.ctrlKey||e.metaKey)return;
+  if(e.altKey||e.ctrlKey||e.metaKey||e.target.closest?.('a[href]'))return;
   const key=e.code;
   if(modal)return;
   if(e.repeat&&(key==='Space'||key==='Enter')){e.preventDefault();return}
